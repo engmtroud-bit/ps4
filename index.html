@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة عائلة الأبطال - GoldHEN</title>
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box {
+            background: linear-gradient(145deg, #1a1a1a, #2a2a2a);
+            padding: 40px;
+            border-radius: 25px;
+            max-width: 700px;
+            width: 100%;
+            border: 2px solid gold;
+            box-shadow: 0 0 50px rgba(255, 215, 0, 0.2);
+        }
+        h1 {
+            color: gold;
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+        .subtitle {
+            color: #ffd700;
+            font-size: 1.1em;
+            opacity: 0.8;
+            margin-bottom: 25px;
+        }
+        .family-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+            margin: 25px 0;
+        }
+        .family-member {
+            background: #0a0a0a;
+            padding: 20px 10px;
+            border-radius: 15px;
+            border: 1px solid #333;
+            transition: all 0.3s ease;
+        }
+        .family-member:hover {
+            border-color: gold;
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(255, 215, 0, 0.1);
+        }
+        .family-member .icon {
+            font-size: 2.5em;
+            display: block;
+            margin-bottom: 10px;
+        }
+        .family-member .name {
+            color: gold;
+            font-size: 1.1em;
+            font-weight: bold;
+            display: block;
+        }
+        .family-member .title {
+            color: #aaa;
+            font-size: 0.8em;
+            display: block;
+            margin-top: 5px;
+        }
+        .photo-container {
+            margin: 20px 0;
+        }
+        .photo-container img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid gold;
+            object-fit: cover;
+            box-shadow: 0 0 40px rgba(255, 215, 0, 0.2);
+        }
+        .description {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #ddd;
+            margin: 20px 0;
+            background: #0a0a0a;
+            padding: 20px;
+            border-radius: 15px;
+            border-right: 4px solid gold;
+        }
+        .golden-text {
+            color: gold;
+            font-weight: bold;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: linear-gradient(145deg, #ffd700, #f0c000);
+            color: #0a0a0a;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1em;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-gold:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 40px rgba(255, 215, 0, 0.4);
+        }
+        .github-link {
+            color: gold;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        .github-link:hover {
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+        }
+        .footer {
+            margin-top: 25px;
+            color: #666;
+            font-size: 0.85em;
+            border-top: 1px solid #222;
+            padding-top: 20px;
+        }
+        @media (max-width: 600px) {
+            .family-grid {
+                grid-template-columns: 1fr;
+            }
+            h1 {
+                font-size: 1.6em;
+            }
+            .box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <!-- العنوان الرئيسي -->
+        <h1>🏆 عائلة الأبطال 🏆</h1>
+        <div class="subtitle">⚡ GoldHEN PS4 Homebrew Team ⚡</div>
+
+        <!-- الصورة الشخصية -->
+        <div class="photo-container">
+            <img src="صورتي.jpg" alt="صورة عائلة الأبطال">
+        </div>
+
+        <!-- بطاقات أفراد العائلة -->
+        <div class="family-grid">
+            <div class="family-member">
+                <span class="icon">⚔️</span>
+                <span class="name">علي السفاح</span>
+                <span class="title">المحارب الأسطوري</span>
+            </div>
+            <div class="family-member">
+                <span class="icon">🧠</span>
+                <span class="name">آدم العبقري</span>
+                <span class="title">عبقري البرمجة</span>
+            </div>
+            <div class="family-member">
+                <span class="icon">❤️</span>
+                <span class="name">الأب الحنون</span>
+                <span class="title">قائد العائلة</span>
+            </div>
+        </div>
+
+        <!-- الوصف -->
+        <div class="description">
+            <span class="golden-text">عائلة الأبطال</span> تجمع بين 
+            <span class="golden-text">القوة</span>، 
+            <span class="golden-text">الذكاء</span>، و 
+            <span class="golden-text">الحب</span>.<br>
+            نحن فريق متخصص في تطوير وتجربة الـ Homebrew على 
+            <span class="golden-text">PlayStation 4</span> 
+            باستخدام <span class="golden-text">GoldHEN</span>.
+        </div>
+
+        <!-- أزرار الإجراءات -->
+        <div>
+            <a href="#" class="btn-gold">▶️ تشغيل GoldHEN</a>
+        </div>
+        <div style="margin-top: 15px;">
+            <a href="https://github.com/engmtroud-bit" target="_blank" class="github-link">
+                📌 تابعنا على GitHub
+            </a>
+        </div>
+
+        <!-- التذييل -->
+        <div class="footer">
+            © 2026 عائلة الأبطال | GoldHEN PS4 Team
+        </div>
+    </div>
+</body>
+</html>
